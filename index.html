@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popeyes Louisiana Kitchen | Portal Empresarial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-navbar">
+    <div class="nav-container">
+      <a href="#" class="site-brand">
+        <img src="assets/popeyes-logo.svg" alt="Popeyes Louisiana Kitchen">
+        <span class="site-brand-title">Popeyes</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#especialidades">Menú</a></li>
+        <li><a href="#especialidades">Promociones</a></li>
+        <li><a href="#subnav-explorar" onclick="document.querySelector('[data-panel=panel-contacto]').click()">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero-banner" style="background-image: url('assets/popeyes-hero-img.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Popeyes Louisiana Kitchen</h1>
+      <p class="hero-subtitle">El Auténtico Pollo Frito de Louisiana • Crujiente y Jugoso</p>
+      <a href="#subnav-explorar" class="hero-scroll-btn" aria-label="Explorar secciones">↓</a>
+    </div>
+  </section>
+
+  <!-- Simple Navbar debajo del Hero -->
+  <nav id="subnav-explorar" class="hero-subnav-wrap" aria-label="Explorar secciones">
+    <div class="hero-subnav">
+      <button type="button" class="subnav-btn active" data-panel="panel-inicio">Inicio</button>
+      <button type="button" class="subnav-btn" data-panel="panel-articulos">Artículos</button>
+      <button type="button" class="subnav-btn" data-panel="panel-opiniones">Opiniones</button>
+      <button type="button" class="subnav-btn" data-panel="panel-contacto">Contacto</button>
+    </div>
+  </nav>
+
+  <!-- PANEL 1: Landing Normal -->
+  <div id="panel-inicio" class="explore-panel active">
+    <main id="especialidades" class="main-container">
+      <div class="posts-column">
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/card-sandwich.jpg" alt="The Chicken Sandwich Popeyes">
+          </div>
+          <h2 class="post-title">The Chicken Sandwich: El Sabor que Conquistó el Mundo</h2>
+          <p class="post-excerpt">
+            Descubre el legendario sándwich de pechuga de pollo crujiente marinada durante 12 horas en auténticas especias cajún de Nueva Orleans, acompañado de pepinillos encurtidos y mayonesa clásica o picante en pan brioche tostado con mantequilla.
+          </p>
+          <div class="post-meta">
+            <span>20 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Popeyes Perú</span></span>
+            <span class="meta-accent">Sándwiches Cajún</span>
+          </div>
+        </article>
+
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/card-chicken.jpg" alt="Piezas de Pollo Signature">
+          </div>
+          <h2 class="post-title">Piezas de Pollo Signature: Marinado de 12 Horas</h2>
+          <p class="post-excerpt">
+            Nuestras tradicionales piezas de pollo empanizadas a mano todos los días, logrando la textura crujiente perfecta por fuera y jugosa por dentro. Disponibles en nuestras recetas Clásica y Picante para compartir en familia.
+          </p>
+          <div class="post-meta">
+            <span>15 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Popeyes Perú</span></span>
+            <span class="meta-accent">Receta Original</span>
+          </div>
+        </article>
+
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/card-sides.jpg" alt="Cajun Fries y Tenders">
+          </div>
+          <h2 class="post-title">Cajun Fries, Hand-Crafted Tenders y Biscuits</h2>
+          <p class="post-excerpt">
+            Acompaña tus combos favoritos con nuestras papas fritas sazonadas con el auténtico condimento cajún de la casa, tenders 100% de lomo de pechuga y nuestros famosos Biscuits calientitos recién horneados.
+          </p>
+          <div class="post-meta">
+            <span>10 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Popeyes Perú</span></span>
+            <span class="meta-accent">Acompañamientos</span>
+          </div>
+        </article>
+      </div>
+
+      <aside class="sidebar-column">
+        <div class="widget">
+          <h3 class="widget-title">Buscar</h3>
+          <form class="search-box" onsubmit="return false;">
+            <input type="text" class="search-input" placeholder="Buscar especialidades..." readonly>
+            <button type="button" class="search-btn">Buscar</button>
+          </form>
+        </div>
+        <div class="widget">
+          <h3 class="widget-title">Publicaciones Recientes</h3>
+          <ul class="widget-list">
+            <li><span class="widget-text-static">The Chicken Sandwich: El Sabor que Conquistó el Mundo</span></li>
+            <li><span class="widget-text-static">Piezas de Pollo Signature: Marinado de 12 Horas</span></li>
+            <li><span class="widget-text-static">Cajun Fries, Hand-Crafted Tenders y Biscuits</span></li>
+          </ul>
+        </div>
+        <div class="widget">
+          <h3 class="widget-title">Categorías del Menú</h3>
+          <ul class="widget-list">
+            <li><span class="widget-text-static">Sándwiches Cajún</span></li>
+            <li><span class="widget-text-static">Pollo Signature</span></li>
+            <li><span class="widget-text-static">Tenders y Acompañamientos</span></li>
+            <li><span class="widget-text-static">Combos Familiares</span></li>
+          </ul>
+        </div>
+        <div class="widget">
+          <h3 class="widget-title">Archivo</h3>
+          <ul class="widget-list">
+            <li><span class="widget-text-static">Noviembre 2026</span></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- PANEL 2: Artículos -->
+  <div id="panel-articulos" class="explore-panel">
+    <section id="articulos" class="main-container">
+      <div class="posts-column">
+        <h2 class="section-block-title">Artículos</h2>
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/art-coherencia.jpg" alt="La coherencia entre lo que una empresa comunica y cómo opera">
+          </div>
+          <h3 class="post-title">La coherencia entre lo que una empresa comunica y cómo opera</h3>
+          <p class="post-excerpt">Cuando una marca gastronómica promete calidad artesanal en sus campañas digitales, esa misma exigencia debe reflejarse en cada detalle de la operación diaria. En Popeyes Louisiana Kitchen, el marinado de 12 horas en especias cajún y el empanizado manual no son solo un discurso publicitario, sino estándares verificables en cocina.</p>
+          <p class="post-excerpt">Los consumidores actuales comparan rápidamente lo que ven en redes sociales y sitios web con su experiencia real en tienda o por delivery. Alinear la comunicación externa con procesos internos consistentes fortalece la reputación corporativa y convierte a cada cliente satisfecho en un embajador de la marca.</p>
+          <div class="post-meta">
+            <span>20 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Rodrigo Ormeño</span></span>
+            <span>Categoría: <span class="meta-accent">Consejos</span></span>
+            <span>Etiquetas: <span class="meta-accent">Comunica, Consejos, Empresa</span></span>
+          </div>
+        </article>
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/art-metricas.jpg" alt="Más allá de las métricas vanidosas">
+          </div>
+          <h3 class="post-title">Más allá de las métricas vanidosas: qué mide realmente el crecimiento de una marca</h3>
+          <p class="post-excerpt">Acumular miles de impresiones o reacciones en redes sociales puede resultar atractivo a primera vista, pero rara vez garantiza la sostenibilidad financiera de un negocio. Las empresas sólidas evalúan indicadores reales como la tasa de recompra, el ticket promedio, los tiempos de despacho y el nivel de recomendación neta.</p>
+          <p class="post-excerpt">En un entorno competitivo, orientar la estrategia digital hacia la conversión real y la fidelización permite tomar decisiones basadas en datos concretos. Medir cuántas personas regresan por el auténtico sabor cajún y completan un pedido en línea ofrece una radiografía precisa del éxito comercial.</p>
+          <div class="post-meta">
+            <span>15 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Rodrigo Ormeño</span></span>
+            <span>Categoría: <span class="meta-accent">Opinión</span></span>
+            <span>Etiquetas: <span class="meta-accent">Opinión, Marca, Crecimiento</span></span>
+          </div>
+        </article>
+        <article class="post-article">
+          <div class="post-thumb">
+            <img src="assets/art-autoridad.jpg" alt="Autoridad real frente al contenido rápido">
+          </div>
+          <h3 class="post-title">Por qué el contenido rápido está perdiendo valor frente a la autoridad real</h3>
+          <p class="post-excerpt">El exceso de publicaciones efímeras y genéricas ha generado fatiga en la audiencia digital. Hoy, los usuarios valoran los contenidos que aportan transparencia, explican el origen de los ingredientes, detallan procesos culinarios auténticos y responden dudas concretas antes de realizar una compra.</p>
+          <p class="post-excerpt">Construir autoridad real en Internet exige constancia, identidad visual definida y contenido de valor bien estructurado en plataformas propias como un portal WordPress optimizado. De esta manera, la marca deja de depender de algoritmos cambiantes y consolida una comunidad fiel.</p>
+          <div class="post-meta">
+            <span>10 de Noviembre, 2026</span>
+            <span>Por <span class="meta-accent">Rodrigo Ormeño</span></span>
+            <span>Categoría: <span class="meta-accent">Moda</span></span>
+            <span>Etiquetas: <span class="meta-accent">Moda, Contenido, Calidad</span></span>
+          </div>
+        </article>
+      </div>
+      <aside class="sidebar-column">
+        <div class="widget">
+          <h3 class="widget-title">Categorías</h3>
+          <ul class="widget-list">
+            <li><span class="widget-text-static">Consejos</span></li>
+            <li><span class="widget-text-static">Moda</span></li>
+            <li><span class="widget-text-static">Opinión</span></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </div>
+
+  <!-- PANEL 3: Opiniones -->
+  <div id="panel-opiniones" class="explore-panel">
+    <section id="opiniones" class="opinions-section" style="margin-top: 3.5rem;">
+      <h2 class="section-block-title">Opiniones</h2>
+      <div class="opinions-grid">
+        <article class="opinion-card">
+          <span class="opinion-tag">Opinión</span>
+          <h3>La mejor crocancia en sándwiches de pollo</h3>
+          <p>"El Chicken Sandwich picante tiene un equilibrio perfecto entre el pan brioche suave, los pepinillos y el pollo crujiente. Definitivamente mi favorito de la carta."</p>
+          <div class="opinion-author">Carlos Mendoza • 22 de Noviembre, 2026</div>
+        </article>
+        <article class="opinion-card">
+          <span class="opinion-tag">Opinión</span>
+          <h3>Sabor auténtico en cada pieza Signature</h3>
+          <p>"Se nota el marinado de especias cajún desde el primer bocado. El combo familiar llegó caliente, bien empaquetado y con biscuits recién horneados."</p>
+          <div class="opinion-author">Valeria Torres • 18 de Noviembre, 2026</div>
+        </article>
+        <article class="opinion-card">
+          <span class="opinion-tag">Opinión</span>
+          <h3>Papas cajún insuperables y atención rápida</h3>
+          <p>"Los tenders acompañados de las Cajun Fries y salsa Blackened Ranch hacen la combinación ideal. Excelente servicio tanto en local como por delivery."</p>
+          <div class="opinion-author">Andrés Paredes • 14 de Noviembre, 2026</div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- PANEL 4: Contacto -->
+  <div id="panel-contacto" class="explore-panel">
+    <section id="contacto-seccion" class="page-container">
+      <h2 class="section-block-title">Contacto</h2>
+      <div class="contact-form-card">
+        <form onsubmit="return false;">
+          <div class="cf-group">
+            <label class="cf-label">Nombre <span>*</span></label>
+            <div class="cf-row">
+              <div><input type="text" class="cf-input" required><span class="cf-sublabel">Nombres</span></div>
+              <div><input type="text" class="cf-input" required><span class="cf-sublabel">Apellidos</span></div>
+            </div>
+          </div>
+          <div class="cf-group">
+            <label class="cf-label">Correo Electrónico <span>*</span></label>
+            <input type="email" class="cf-input" required>
+          </div>
+          <div class="cf-group">
+            <label class="cf-label">Comentario o Mensaje</label>
+            <textarea class="cf-textarea" required></textarea>
+          </div>
+          <button type="submit" class="cf-submit">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <ul class="footer-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#especialidades">Menú</a></li>
+      <li><a href="#especialidades">Promociones</a></li>
+      <li><a href="#subnav-explorar">Contacto</a></li>
+    </ul>
+    <div class="footer-developer">Desarrollado por: Rodrigo Daniel Ormeño Llanos</div>
+    <div class="footer-credits">© 2026 <strong>Popeyes Louisiana Kitchen, Inc.</strong> • Portal Empresarial (ID: 001681961 | Bloque: 406)</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.subnav-btn[data-panel]');
+      var panels = document.querySelectorAll('.explore-panel');
+      function activatePanel(panelId) {
+        btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-panel') === panelId); });
+        panels.forEach(function (p) { p.classList.toggle('active', p.id === panelId); });
+      }
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () { activatePanel(btn.getAttribute('data-panel')); });
+      });
+    })();
+  </script>
+
+</body>
+</html>

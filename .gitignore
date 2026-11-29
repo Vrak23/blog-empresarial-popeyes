@@ -1,0 +1,9 @@
+# WordPress & OS temporary files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE configs
+.vscode/
+.idea/
